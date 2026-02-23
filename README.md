@@ -5,17 +5,17 @@
 <!-- shields -->
 
 <p align="center">
-    <a href="https://github.com/DBUG-DBUG/DBUG-DBUG"><img src="https://img.shields.io/badge/status-updating-2DFF91"></a>
+    <a href="https://github.com/dbugdebug"><img src="https://img.shields.io/badge/status-updating-2DFF91"></a>
     <!-- <a href="https://github.com/rust-lang/rust"><img src="https://img.shields.io/badge/Rust-^1.74.1-FF2D9B?logo=rust&logoColor=white"></a> -->
     <!-- <a href="https://github.com/python/cpython"><img src="https://img.shields.io/badge/Python-^3.10-FF2D9B?logo=python&logoColor=white"></a> -->
     <!-- <a href="https://github.com/vercel/next.js"><img src="https://img.shields.io/badge/Next.js-^14.0.3-FF2D9B?logo=nextdotjs&logoColor=white"></a> -->
     <!-- <a href="https://github.com/dcurtis/markdown-mark"><img src="https://img.shields.io/badge/Markdwon-mdx-FF2D9B?logo=markdown&logoColor=white"></a> -->
-    <a href="https://github.com/DBUG-DBUG/DBUG-DBUG/graphs/contributors"><img src="https://img.shields.io/github/contributors/DBUG-DBUG/DBUG-DBUG?style=flat&logo=github&logoColor=white&color=%23F44D40"></a>
-    <a href="https://github.com/DBUG-DBUG?tab=followers"><img src="https://img.shields.io/github/followers/DBUG-DBUG?style=flat&logo=github&logoColor=white&color=orange"></a>
-    <a href="https://github.com/DBUG-DBUG/DBUG-DBUG/network/members"><img src="https://img.shields.io/github/forks/DBUG-DBUG/DBUG-DBUG?style=flat&logo=github&logoColor=white&color=gold"></a>
-    <a href="https://github.com/DBUG-DBUG/DBUG-DBUG/stargazers"><img src="https://img.shields.io/github/stars/DBUG-DBUG?affiliations=OWNER&style=flat&logo=github&logoColor=white&color=%2327C2A0"></a>
-    <a href="https://github.com/DBUG-DBUG/DBUG-DBUG/watchers"><img src="https://img.shields.io/github/watchers/DBUG-DBUG/DBUG-DBUG?style=flat&logo=github&logoColor=white&color=%233A94EB"></a>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=DBUG-DBUG.DBUG-DBUG?left_color=white&right_color=%23A54EE0" alt="visitors"/>
+    <a href="https://github.com/dbugdebug/dbugdebug/graphs/contributors"><img src="https://img.shields.io/github/contributors/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=%23F44D40"></a>
+    <a href="https://github.com/dbugdebug?tab=followers"><img src="https://img.shields.io/github/followers/dbugdebug?style=flat&logo=github&logoColor=white&color=orange"></a>
+    <a href="https://github.com/dbugdebug/dbugdebug/network/members"><img src="https://img.shields.io/github/forks/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=gold"></a>
+    <a href="https://github.com/dbugdebug/dbugdebug/stargazers"><img src="https://img.shields.io/github/stars/dbugdebug?affiliations=OWNER&style=flat&logo=github&logoColor=white&color=%2327C2A0"></a>
+    <a href="https://github.com/dbugdebug/dbugdebug/watchers"><img src="https://img.shields.io/github/watchers/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=%233A94EB"></a>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=dbugdebug.dbugdebug?left_color=white&right_color=%23A54EE0" alt="visitors"/>
 </p>
 
 <!-- banner-header -->
@@ -24,7 +24,7 @@
 
 <!-- ticker -->   
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=800&pause=1000&center=true&vCenter=true&random=false&width=900&height=66&lines=Hi+there+%F0%9F%91%8B%2C+I+am+DBUG-DBUG.;Welcome+to+My+Profile!;Stay+learning%2C+stay+hungry!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=800&pause=1000&center=true&vCenter=true&random=false&width=900&height=66&lines=Hi+there+%F0%9F%91%8B%2C+I+am+dbugdebug.;Welcome+to+My+Profile!;Stay+learning%2C+stay+hungry!)](https://git.io/typing-svg)
 
 <!-- skills -->
 
@@ -43,17 +43,17 @@
 
 | Github Stats                                                                                                                                 | Language Stats                                                                                                                |
 |----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| ![DBUG-DBUG' github stats](https://github-readme-stats.vercel.app/api?username=DBUG-DBUG&show_icons=true&theme=algolia&include_all_commits=true) | ![DBUG-DBUG' github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=DBUG-DBUG&theme=algolia&layout=compact) |
+| ![dbugdebug' github stats](https://github-readme-stats.vercel.app/api?username=dbugdebug&show_icons=true&theme=algolia&include_all_commits=true) | ![dbugdebug' github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=dbugdebug&theme=algolia&layout=compact) |
 
 #### Thank you for visiting and staring :heart:
 
 <!-- star history -->
 
-<a href="https://star-history.com/#DBUG-DBUG/DBUG-DBUG&Date">
+<a href="https://star-history.com/#dbugdebug/dbugdebug&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=DBUG-DBUG/DBUG-DBUG&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=DBUG-DBUG/DBUG-DBUG&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=DBUG-DBUG/DBUG-DBUG&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dbugdebug/dbugdebug&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=dbugdebug/dbugdebug&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=dbugdebug/dbugdebug&type=Date" />
   </picture>
 </a>
 
@@ -61,7 +61,7 @@
 
 ## License
 
-[![License](https://img.shields.io/badge/License-MIT-%23FF2D55?style=flat&labelColor=%235856D6&color=%23FF2D55)](https://github.com/DBUG-DBUG/DBUG-DBUG/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-%23FF2D55?style=flat&labelColor=%235856D6&color=%23FF2D55)](https://github.com/dbugdebug/dbugdebug/blob/main/LICENSE)
 
 <!-- banner-bottom -->
 
