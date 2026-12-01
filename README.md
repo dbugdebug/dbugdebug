@@ -1,26 +1,12 @@
  <div align="center">
 
-<img src="./banner.svg" alt="dbugdebug — systems, intelligence & security" width="100%" />
-
 <br />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=3DFCB2&center=true&vCenter=true&width=760&height=45&lines=%24+whoami+%E2%86%92+dbugdebug;Explore.+Understand.+Build.+Repeat.;From+systems+to+intelligence.;Stay+curious.+Stay+humble.)](https://git.io/typing-svg)
 
 </div>
 
----
-
-### 0x01 &nbsp; WHOAMI
-
-**Software Engineering · AI Research · Cybersecurity**
-
-Interested in how things work beneath the surface.
-
-I build systems, explore intelligent models, and take things apart to understand their underlying mechanisms.
-
----
-
-### 0x02 &nbsp; INTERESTS
+### 0x00 &nbsp; INTERESTS
 
 A few areas that keep me curious:
 
@@ -30,7 +16,7 @@ A few areas that keep me curious:
 
 ---
 
-### 0x03 &nbsp; LANGUAGES
+### 0x01 &nbsp; LANGUAGES
 
 ![Rust](https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=E63946)
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3DFCB2)
@@ -47,7 +33,7 @@ A few areas that keep me curious:
 
 ---
 
-### 0x04 &nbsp; ECOSYSTEM
+### 0x02 &nbsp; ECOSYSTEM
 
 **01 / AI & Data**
 
@@ -104,7 +90,7 @@ A few areas that keep me curious:
 
 ---
 
-### 0x05 &nbsp; WORKBENCH
+### 0x04 &nbsp; WORKBENCH
 
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-161B22?style=flat-square&logo=intellijidea&logoColor=3DFCB2)
 ![Xcode](https://img.shields.io/badge/Xcode-161B22?style=flat-square&logo=xcode&logoColor=3DFCB2)
@@ -116,7 +102,7 @@ A few areas that keep me curious:
 
 ---
 
-### 0x06 &nbsp; KNOWLEDGE
+### 0x05 &nbsp; KNOWLEDGE
 
 **Computer Science**  
 Algorithms & Data Structures · Operating Systems · Computer Networks · Computer Architecture · Databases
@@ -141,7 +127,7 @@ Literature Review · Reproducibility · Data Analysis · Critical Thinking · Te
 
 ---
 
-### 0x07 &nbsp; SECURITY
+### 0x06 &nbsp; SECURITY
 
 A continuing exploration of systems, vulnerabilities, and model behavior.
 
@@ -171,7 +157,7 @@ dbugdebug@lab:~$ ./recon --mode ethical
 
 ---
 
-### 0x09 &nbsp; DIRECTIVE
+### 0x07 &nbsp; DIRECTIVE
 
 > Learn deeply. Build carefully. Break things only to understand them.
 
