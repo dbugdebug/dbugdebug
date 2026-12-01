@@ -1,68 +1,182 @@
-<!-- banner-top -->
+ <div align="center">
 
-![](assets/svg/banner-top.svg)
+<img src="./banner.svg" alt="dbugdebug — systems, intelligence & security" width="100%" />
 
-<!-- shields -->
+<br />
 
-<p align="center">
-    <a href="https://github.com/dbugdebug"><img src="https://img.shields.io/badge/status-updating-2DFF91"></a>
-    <!-- <a href="https://github.com/rust-lang/rust"><img src="https://img.shields.io/badge/Rust-^1.74.1-FF2D9B?logo=rust&logoColor=white"></a> -->
-    <!-- <a href="https://github.com/python/cpython"><img src="https://img.shields.io/badge/Python-^3.10-FF2D9B?logo=python&logoColor=white"></a> -->
-    <!-- <a href="https://github.com/vercel/next.js"><img src="https://img.shields.io/badge/Next.js-^14.0.3-FF2D9B?logo=nextdotjs&logoColor=white"></a> -->
-    <!-- <a href="https://github.com/dcurtis/markdown-mark"><img src="https://img.shields.io/badge/Markdwon-mdx-FF2D9B?logo=markdown&logoColor=white"></a> -->
-    <a href="https://github.com/dbugdebug/dbugdebug/graphs/contributors"><img src="https://img.shields.io/github/contributors/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=%23F44D40"></a>
-    <a href="https://github.com/dbugdebug?tab=followers"><img src="https://img.shields.io/github/followers/dbugdebug?style=flat&logo=github&logoColor=white&color=orange"></a>
-    <a href="https://github.com/dbugdebug/dbugdebug/network/members"><img src="https://img.shields.io/github/forks/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=gold"></a>
-    <a href="https://github.com/dbugdebug/dbugdebug/stargazers"><img src="https://img.shields.io/github/stars/dbugdebug?affiliations=OWNER&style=flat&logo=github&logoColor=white&color=%2327C2A0"></a>
-    <a href="https://github.com/dbugdebug/dbugdebug/watchers"><img src="https://img.shields.io/github/watchers/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=%233A94EB"></a>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=dbugdebug.dbugdebug?left_color=white&right_color=%23A54EE0" alt="visitors"/>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=3DFCB2&center=true&vCenter=true&width=760&height=45&lines=%24+whoami+%E2%86%92+dbugdebug;Explore.+Understand.+Build.+Repeat.;From+systems+to+intelligence.;Stay+curious.+Stay+humble.)](https://git.io/typing-svg)
 
-<!-- banner-header -->
+</div>
 
-![](assets/img/banner-header.png)
+---
 
-<!-- ticker -->   
+### 0x01 &nbsp; WHOAMI
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=800&pause=1000&center=true&vCenter=true&random=false&width=900&height=66&lines=Hi+there+%F0%9F%91%8B%2C+I+am+dbugdebug.;Welcome+to+My+Profile!;Stay+learning%2C+stay+hungry!)](https://git.io/typing-svg)
+**Software Engineering · AI Research · Cybersecurity**
 
-<!-- skills -->
+Interested in how things work beneath the surface.
 
-| Key                                             | Value                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Language**                                    | ![Rust](https://img.shields.io/badge/-Rust-%23FF2D55?style=flat&logo=rust&logoColor=%23FFFFFF&color=%23FF2D55) ![Python](https://img.shields.io/badge/-Python-%23FF2D55?style=flat&logo=python&logoColor=%23FFFFFF&color=%23FF2D55) ![Typescript](https://img.shields.io/badge/-Typescript-%23FF2D55?style=flat&logo=typescript&logoColor=%23FFFFFF&color=%23FF2D55)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| **Tools & Platform**                            | ![Rocket.Chat](https://img.shields.io/badge/-Rocket.Chat-%235856D6?style=flat&logo=rocketdotchat&logoColor=%23FFFFFF&color=%235856D6) <br/> ![Django](https://img.shields.io/badge/-Django-%235856D6?style=flat&logo=django&logoColor=%23FFFFFF&color=%235856D6) ![FastAPI](https://img.shields.io/badge/-FastAPI-%235856D6?style=flat&logo=fastapi&logoColor=%23FFFFFF&color=%235856D6) ![NumPy](https://img.shields.io/badge/-NumPy-%235856D6?style=flat&logo=numpy&logoColor=%23FFFFFF&color=%235856D6) ![pandas](https://img.shields.io/badge/-pandas-%235856D6?style=flat&logo=pandas&logoColor=%23FFFFFF&color=%235856D6) ![OpenCV](https://img.shields.io/badge/-OpenCV-%235856D6?style=flat&logo=opencv&logoColor=%23FFFFFF&color=%235856D6) <br/> ![React](https://img.shields.io/badge/-React-%235856D6?style=flat&logo=react&logoColor=%23FFFFFF&color=%235856D6) ![Next.js](https://img.shields.io/badge/-Next.js-%235856D6?style=flat&logo=nextdotjs&logoColor=%23FFFFFF&color=%235856D6) ![Ant Design](https://img.shields.io/badge/-Ant%20Design-%235856D6?style=flat&logo=antdesign&logoColor=%23FFFFFF&color=%235856D6) ![Apache ECharts](https://img.shields.io/badge/-Apache%20ECharts-%235856D6?style=flat&logo=apacheecharts&logoColor=%23FFFFFF&color=%235856D6) <br/> ![HTML5](https://img.shields.io/badge/-HTML5-%235856D6?style=flat&logo=html5&logoColor=%23FFFFFF&color=%235856D6) ![CSS3](https://img.shields.io/badge/-CSS3-%235856D6?style=flat&logo=css3&logoColor=%23FFFFFF&color=%235856D6) ![Sass](https://img.shields.io/badge/-Sass-%235856D6?style=flat&logo=sass&logoColor=%23FFFFFF&color=%235856D6) |
-| **IDE**                                         | ![CLion](https://img.shields.io/badge/-CLion-%23007AFF?style=flat&logo=clion&logoColor=%23FFFFFF&color=%23007AFF) ![PyCharm](https://img.shields.io/badge/-PyCharm-%23007AFF?style=flat&logo=pycharm&logoColor=%23FFFFFF&color=%23007AFF) ![WebStorm](https://img.shields.io/badge/-WebStorm-%23007AFF?style=flat&logo=webstorm&logoColor=%23FFFFFF&color=%23007AFF) ![DataGrip](https://img.shields.io/badge/-DataGrip-%23007AFF?style=flat&logo=datagrip&logoColor=%23FFFFFF&color=%23007AFF)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **Knownledge**                                  | ![Economics](https://img.shields.io/badge/-Economics-%235AC8FA?style=flat&logo=apple&logoColor=%23FFFFFF&color=%235AC8FA) ![Statistics](https://img.shields.io/badge/-Statistics-%235AC8FA?style=flat&logo=apple&logoColor=%23FFFFFF&color=%235AC8FA) ![Computer science](https://img.shields.io/badge/-Computer%20science-%235AC8FA?style=flat&logo=apple&logoColor=%23FFFFFF&color=%235AC8FA) ![Software development](https://img.shields.io/badge/-Software%20development-%235AC8FA?style=flat&logo=apple&logoColor=%23FFFFFF&color=%235AC8FA)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| **CI / CD**                                     | ![Git](https://img.shields.io/badge/-Git-%234CD964?style=flat&logo=git&color=%234CD964) ![Github](https://img.shields.io/badge/-Github-%234CD964?style=flat&logo=github&color=%234CD964) ![Gitlab](https://img.shields.io/badge/-Gitlab-%234CD964?style=flat&logo=gitlab&color=%234CD964)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| **Databases**                                   | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-%23FFCC00?style=flat&logo=postgresql&color=%23FFCC00) ![MongoDB](https://img.shields.io/badge/-MongoDB-%23FFCC00?style=flat&logo=mongodb&color=%23FFCC00) ![SQLite](https://img.shields.io/badge/-SQLite-%23FFCC00?style=flat&logo=sqlite&color=%23FFCC00) ![MySQL](https://img.shields.io/badge/-MySQL-%23FFCC00?style=flat&logo=mysql&color=%23FFCC00)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| **OS**                                          | ![macOS](https://img.shields.io/badge/-macOS-%23FF9500?style=flat&logo=macos&color=%23FF9500) ![Linux](https://img.shields.io/badge/-Linux-%23FF9500?style=flat&logo=linux&color=%23FF9500) ![Windows](https://img.shields.io/badge/-Windows-%23FF9500?style=flat&logo=windows&color=%23FF9500) <br/> ![Arch Linux](https://img.shields.io/badge/-Arch%20Linux-%23FF9500?style=flat&logo=archlinux&color=%23FF9500) ![Manjaro](https://img.shields.io/badge/-Manjaro-%23FF9500?style=flat&logo=manjaro&color=%23FF9500) ![Fedora](https://img.shields.io/badge/-Fedora-%23FF9500?style=flat&logo=fedora&color=%23FF9500) ![Debian](https://img.shields.io/badge/-Debian-%23FF9500?style=flat&logo=debian&color=%23FF9500) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-%23FF9500?style=flat&logo=ubuntu&color=%23FF9500) ![Kubuntu](https://img.shields.io/badge/-Kubuntu-%23FF9500?style=flat&logo=kubuntu&color=%23FF9500)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| **Machine Learning / Deep Learning frameworks** | ![Jupyter](https://img.shields.io/badge/-Jupyter-%23FF3B30?style=flat&logo=jupyter&logoColor=%23FFFFFF&color=%23FF3B30) ![SciPy](https://img.shields.io/badge/-SciPy-%23FF3B30?style=flat&logo=scipy&logoColor=%23FFFFFF&color=%23FF3B30) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-%23FF3B30?style=flat&logo=scikitlearn&logoColor=%23FFFFFF&color=%23FF3B30) ![PyTorch](https://img.shields.io/badge/-PyTorch-%23FF3B30?style=flat&logo=pytorch&logoColor=%23FFFFFF&color=%23FF3B30)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+I build systems, explore intelligent models, and take things apart to understand their underlying mechanisms.
 
-<!-- card stats -->
+---
 
-| Github Stats                                                                                                                                 | Language Stats                                                                                                                |
-|----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| ![dbugdebug' github stats](https://github-readme-stats.vercel.app/api?username=dbugdebug&show_icons=true&theme=algolia&include_all_commits=true) | ![dbugdebug' github stats](https://github-readme-stats.vercel.app/api/top-langs/?username=dbugdebug&theme=algolia&layout=compact) |
+### 0x02 &nbsp; INTERESTS
 
-#### Thank you for visiting and staring :heart:
+A few areas that keep me curious:
 
-<!-- star history -->
+`Systems Programming` &nbsp; `Machine Learning` &nbsp; `LLM Safety`  
+`Distributed Systems` &nbsp; `Reverse Engineering` &nbsp; `Network Security`  
+`Economics` &nbsp; `Political Economy` &nbsp; `Political Science`
 
-<a href="https://star-history.com/#dbugdebug/dbugdebug&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=dbugdebug/dbugdebug&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=dbugdebug/dbugdebug&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=dbugdebug/dbugdebug&type=Date" />
-  </picture>
-</a>
+---
 
-<!-- license -->
+### 0x03 &nbsp; LANGUAGES
 
-## License
+![Rust](https://img.shields.io/badge/Rust-161B22?style=flat-square&logo=rust&logoColor=E63946)
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3DFCB2)
+![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=3DFCB2)
+![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=3DFCB2)
+![C++](https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=3DFCB2)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3DFCB2)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=3DFCB2)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=3DFCB2)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=3DFCB2)
+![Shell](https://img.shields.io/badge/Shell-161B22?style=flat-square&logo=gnubash&logoColor=3DFCB2)
+![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=postgresql&logoColor=3DFCB2)
+![Markdown](https://img.shields.io/badge/Markdown-161B22?style=flat-square&logo=markdown&logoColor=3DFCB2)
 
-[![License](https://img.shields.io/badge/License-MIT-%23FF2D55?style=flat&labelColor=%235856D6&color=%23FF2D55)](https://github.com/dbugdebug/dbugdebug/blob/main/LICENSE)
+---
 
-<!-- banner-bottom -->
+### 0x04 &nbsp; ECOSYSTEM
 
-![](assets/svg/banner-bottom.svg)
+**01 / AI & Data**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=58A6FF)
+![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=58A6FF)
+![SciPy](https://img.shields.io/badge/SciPy-161B22?style=flat-square&logo=scipy&logoColor=58A6FF)
+![pandas](https://img.shields.io/badge/pandas-161B22?style=flat-square&logo=pandas&logoColor=58A6FF)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikitlearn&logoColor=58A6FF)
+![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=58A6FF)
+![Jupyter](https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=58A6FF)
+
+**02 / Backend & Frontend**
+
+![Django](https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=3DFCB2)
+![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=3DFCB2)
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=58A6FF)
+![Ant Design](https://img.shields.io/badge/Ant_Design-161B22?style=flat-square&logo=antdesign&logoColor=58A6FF)
+![ECharts](https://img.shields.io/badge/ECharts-161B22?style=flat-square&logo=apacheecharts&logoColor=58A6FF)
+![Sass](https://img.shields.io/badge/Sass-161B22?style=flat-square&logo=sass&logoColor=58A6FF)
+
+**03 / Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=3DFCB2)
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=3DFCB2)
+![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3DFCB2)
+
+**04 / Infrastructure & DevOps**
+
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=58A6FF)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=58A6FF)
+![GitLab](https://img.shields.io/badge/GitLab-161B22?style=flat-square&logo=gitlab&logoColor=58A6FF)
+![Gitea](https://img.shields.io/badge/Gitea-161B22?style=flat-square&logo=gitea&logoColor=58A6FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-161B22?style=flat-square&logo=githubactions&logoColor=58A6FF)
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=3DFCB2)
+![macOS](https://img.shields.io/badge/macOS-161B22?style=flat-square&logo=apple&logoColor=3DFCB2)
+![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logo=windows&logoColor=3DFCB2)
+![Azure](https://img.shields.io/badge/Azure-161B22?style=flat-square&logo=microsoftazure&logoColor=58A6FF)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-161B22?style=flat-square&logo=cloudflare&logoColor=58A6FF)
+![Homebrew](https://img.shields.io/badge/Homebrew-161B22?style=flat-square&logo=homebrew&logoColor=3DFCB2)
+![uv](https://img.shields.io/badge/uv-161B22?style=flat-square&logo=uv&logoColor=3DFCB2)
+![OrbStack](https://img.shields.io/badge/OrbStack-161B22?style=flat-square&logo=docker&logoColor=3DFCB2)
+![SSH](https://img.shields.io/badge/SSH-161B22?style=flat-square&logo=linux&logoColor=3DFCB2)
+
+**05 / Security Toolkit**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-161B22?style=flat-square&logo=wireshark&logoColor=E63946)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-161B22?style=flat-square&logo=burpsuite&logoColor=E63946)
+![Nmap](https://img.shields.io/badge/Nmap-161B22?style=flat-square&logo=linux&logoColor=E63946)
+![Ghidra](https://img.shields.io/badge/Ghidra-161B22?style=flat-square&logo=ghidra&logoColor=E63946)
+![GDB](https://img.shields.io/badge/GDB-161B22?style=flat-square&logo=gnu&logoColor=E63946)
+![IDA](https://img.shields.io/badge/IDA-161B22?style=flat-square&logo=idapro&logoColor=E63946)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-161B22?style=flat-square&logo=owasp&logoColor=E63946)
+
+---
+
+### 0x05 &nbsp; WORKBENCH
+
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-161B22?style=flat-square&logo=intellijidea&logoColor=3DFCB2)
+![Xcode](https://img.shields.io/badge/Xcode-161B22?style=flat-square&logo=xcode&logoColor=3DFCB2)
+![CodeRunner](https://img.shields.io/badge/CodeRunner-161B22?style=flat-square&logo=visualstudiocode&logoColor=3DFCB2)
+![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=3DFCB2)
+![PyCharm](https://img.shields.io/badge/PyCharm-161B22?style=flat-square&logo=pycharm&logoColor=58A6FF)
+![Navicat Premium](https://img.shields.io/badge/Navicat_Premium-161B22?style=flat-square&logo=mysql&logoColor=58A6FF)
+![Jupyter · Colab](https://img.shields.io/badge/Jupyter_·_Google_Colab-161B22?style=flat-square&logo=googlecolab&logoColor=58A6FF)
+
+---
+
+### 0x06 &nbsp; KNOWLEDGE
+
+**Computer Science**  
+Algorithms & Data Structures · Operating Systems · Computer Networks · Computer Architecture · Databases
+
+**Software Engineering**  
+System Design · Distributed Systems · API Design · Testing · CI/CD
+
+**Artificial Intelligence**  
+Machine Learning · Deep Learning · NLP · LLMs · RAG · Model Evaluation · AI Safety
+
+**Cybersecurity**  
+Network Security · Web Security · Reverse Engineering · Binary Exploitation · OSINT · Threat Modeling
+
+**Mathematics & Statistics**  
+Linear Algebra · Calculus · Probability · Statistics · Optimization · Experimental Design
+
+**Economics & Political Science**  
+Microeconomics · Macroeconomics · Political Economy · Institutional Economics · Digital Economy · Public Policy · International Relations
+
+**Research Methods**  
+Literature Review · Reproducibility · Data Analysis · Critical Thinking · Technical Writing
+
+---
+
+### 0x07 &nbsp; SECURITY
+
+A continuing exploration of systems, vulnerabilities, and model behavior.
+
+```bash
+dbugdebug@lab:~$ ./recon --mode ethical
+
+  RESEARCH     network · web · threat intelligence
+  SYSTEMS      reverse engineering · binary exploitation
+  INTELLIGENCE OSINT · LLM security
+  MODELS       prompt injection · jailbreak · unlearning
+
+  ───────────────────────────────────────────────
+  PURPOSE      research / analysis / defense
+```
+
+<sub>Security research in authorized environments, with an emphasis on understanding and defense.</sub>
+
+---
+
+### 0x08 &nbsp; TELEMETRY
+
+<div align="center">
+  <img src="./assets/stats/github-stats.svg" height="165" alt="GitHub statistics" />
+  &nbsp;&nbsp;
+  <img src="./assets/stats/top-languages.svg" height="165" alt="Top languages" />
+</div>
+
+---
+
+### 0x09 &nbsp; DIRECTIVE
+
+> Learn deeply. Build carefully. Break things only to understand them.
+
+<div align="right">
+
+<sub>`EOF` &nbsp; · &nbsp; dbugdebug &nbsp; · &nbsp; Stay curious.</sub>
+
+</div>
