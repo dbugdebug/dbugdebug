@@ -1,5 +1,12 @@
  <div align="center">
 
+<a href="https://github.com/dbugdebug/dbugdebug/graphs/contributors"><img src="https://img.shields.io/github/contributors/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=%23F44D40"></a>
+ <a href="https://github.com/dbugdebug?tab=followers"><img src="https://img.shields.io/github/followers/dbugdebug?style=flat&logo=github&logoColor=white&color=orange"></a>
+ <a href="https://github.com/dbugdebug/dbugdebug/network/members"><img src="https://img.shields.io/github/forks/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=gold"></a>
+<a href="https://github.com/dbugdebug/dbugdebug/stargazers"><img src="https://img.shields.io/github/stars/dbugdebug?affiliations=OWNER&style=flat&logo=github&logoColor=white&color=%2327C2A0"></a>
+<a href="https://github.com/dbugdebug/dbugdebug/watchers"><img src="https://img.shields.io/github/watchers/dbugdebug/dbugdebug?style=flat&logo=github&logoColor=white&color=%233A94EB"></a>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=dbugdebug.dbugdebug?left_color=white&right_color=%23A54EE0" alt="visitors"/>
+
 <br />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=1000&color=3DFCB2&center=true&vCenter=true&width=760&height=45&lines=%24+whoami+%E2%86%92+dbugdebug;Explore.+Understand.+Build.+Repeat.;From+systems+to+intelligence.;Stay+curious.+Stay+humble.)](https://git.io/typing-svg)
