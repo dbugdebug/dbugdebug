@@ -17,8 +17,7 @@
   <circle cx="600" cy="80" r="3" fill="#3DFCB2"/>
   <circle cx="260" cy="190" r="3" fill="#58A6FF"/>
   <circle cx="500" cy="150" r="3" fill="#58A6FF"/>
-  <text x="440" y="118" text-anchor="middle" font-family="'Fira Code',monospace" font-size="46" fill="#3DFCB2">dbugdebug</text>
-  <text x="440" y="150" text-anchor="middle" font-family="'Fira Code',monospace" font-size="14" fill="#58A6FF" letter-spacing="4">SOFTWARE · AI RESEARCH · SECURITY</text>
+  <text x="440" y="158" text-anchor="middle" font-family="'Fira Code',monospace" font-size="90" fill="#3DFCB2">dbugdebug</text>
   <text x="30" y="245" font-family="'Fira Code',monospace" font-size="11" fill="#A0AAB5">$ whoami</text>
   <text x="850" y="245" text-anchor="end" font-family="'Fira Code',monospace" font-size="11" fill="#3DFCB2">SYSTEM ONLINE</text>
 </svg>
